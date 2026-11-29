@@ -1,0 +1,6 @@
+﻿.venv/
+__pycache__/
+.ipynb_checkpoints/
+RealVsFake_dataset/
+models/
+*.zip
